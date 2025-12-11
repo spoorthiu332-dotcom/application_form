@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mesmerizing Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🌟 Online Application Form 🌟</h1>
+    <form id="regForm" action="submit.php" method="POST">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" name="fullname" required>
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required>
+      </div>
+      <div class="form-group">
+        <label>Course Applying For</label>
+        <select name="course" required>
+          <option value="">Select a course</option>
+          <option value="Web Development">Web Development</option>
+          <option value="Data Science">Data Science</option>
+          <option value="AI & ML">AI & ML</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>About Yourself</label>
+        <textarea name="about" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn">Submit Application 🚀</button>
+    </form>
+  </div>
+</body>
+</html>
